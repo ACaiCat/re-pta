@@ -2,6 +2,10 @@
 
 PTA 题集重练用户脚本：在题集原有的答题和评测界面中重新练习。
 
-## 使用
+## 📋 安装
 
-在浏览器中安装用户脚本管理器（如 Tampermonkey），然后导入 `pta-review.user.js`。打开脚本头部 `@match` 指定的 PTA 题集页面即可使用。
+1. 确保已安装[Tampermonkey](https://www.tampermonkey.net/)或其他脚本管理器
+
+2. 点击[安装脚本](https://github.com/ACaiCat/re-pta/raw/refs/heads/main/pta-review.user.js)
+
+3. 打开 PTA 题集页面即可使用
